@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Anbolir
 
-<!--
-**TonyTech-335/TonyTech-335** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year B.Tech Computer Science and Engineering student at VIT Chennai.
 
-Here are some ideas to get you started:
+I like understanding how computers work underneath. This year I'm learning data structures and algorithms in C++, and an operating system written from scratch is on my long-term list. I also want to use ML models in real projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hackathons
+
+**Quantum-Learn-A-Thon 2026, VIT Chennai:** third place with team QuantaQrious. We built a browser tutorial on why Shor's algorithm breaks RSA and lattice cryptography holds, and a QKD simulation (BB84, B92, E91) for the final. [Live demo](https://farrizjoy.github.io/QuantaQrious/)
+
+**BUILD HOURS: GAME ZONE, Microsoft Innovations Club:** participant, 2026
+
+## Learning next
+
+C++ STL, Git, Linux basics, operating system concepts
