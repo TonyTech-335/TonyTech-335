@@ -2,7 +2,7 @@
 
 First-year B.Tech Computer Science and Engineering student at VIT Chennai.
 
-I like understanding how computers work underneath. This year I'm learning data structures and algorithms in C++, and an operating system written from scratch is on my long-term list. I also want to use ML models in real projects.
+I like understanding how computers work underneath. This year I'm learning data structures and algorithms in C++
 
 ## Hackathons
 
@@ -12,4 +12,4 @@ I like understanding how computers work underneath. This year I'm learning data 
 
 ## Learning next
 
-C++ STL, Git, Linux basics, operating system concepts
+C++ STL, Git, Linux basics
